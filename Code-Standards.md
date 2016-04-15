@@ -1,1 +1,2 @@
-Welcome to the CI-POC wiki!
+### Purpose of Page
+This page is meant to serve as a location to store coding standards by the team.  These standards should be clear, easily identifiable, and evolving.  The expectation is that you have reviewed these items and any of these standards would be incorporated into your pull request.  Meeting these standards should improve code quality of the team and speed up the "mundane" part of peer and code reviews.
